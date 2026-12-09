@@ -1,0 +1,30 @@
+aid: lordevo-com
+name: Lordevo
+description: 'Lordevo is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/lordevo-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-09'
+modified: '2026-12-09'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://lordevo.com
+- type: Documentation
+  url: https://shop.lordevo.com/openapi.json
+x-submission-notes: 'Two APIs, one provider (Lordevo Sdn Bhd, Malaysia): (1) Lordevo Shop https://shop.lordevo.com
+  -- x402 pay-per-call website/SEO/DNS checks, OpenAPI /openapi.json, MCP /mcp, agent-card, llms.txt;
+  (2) Lordevo Agent Directory https://lordevo.com/agents -- read-only directory, OpenAPI https://lordevo.com/openapi.json,
+  MCP https://lordevo.com/mcp'
+x-submission-probe: both openapi 200, nonsense 404
