@@ -72,16 +72,78 @@ Lordevo provides independent SEO and website security services, offering free sc
 
 Everything profiled for Lordevo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lordevo-com/](https://apis.io/providers/lordevo-com/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lordevo Domain Security](https://apis.io/security/lordevo-com/lordevo-com-domain-security/)
+- [Lordevo Vulnerability Disclosure](https://apis.io/security/lordevo-com/lordevo-com-vulnerability-disclosure/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://lordevo.com)
 - [Documentation](https://shop.lordevo.com/openapi.json)
+- [Pricing](https://seo.lordevo.com/pricing)
+- [Blog](https://blog.lordevo.com/)
+- [Security](https://blog.lordevo.com/tag/security)
+- [Terms of service](https://seo.lordevo.com/terms)
+- [Privacy policy](https://seo.lordevo.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/lordevo-com/](https://apis.io/providers/lordevo-com/).
+**Kin Score 16.1** — emerging · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 25.5 |
+
+**Agent readiness 8.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lordevo-com/](https://apis.io/providers/lordevo-com/).
 
 ## How this profile is made
 
